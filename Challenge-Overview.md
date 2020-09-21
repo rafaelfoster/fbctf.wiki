@@ -15,11 +15,11 @@ Flags are problems that you need to break apart to find the hidden solution. The
 
 Bases are the levels that are part of the "King of the Hill" type of games. They represent a system, that has to be compromised and whoever takes it gets a number of points, the first time. In addition to that, it also rewards control based on time, rewarding with a number of points every cycle. All this numbers can be fully customized using the Configuration section in the admin page.
 
-In order to setup a Base level, you need an agent running in the target system to read the contents of the file ```/tmp/SCORE_POINTS```. If the file contains the name of one of the teams participating in the competition, the points will go to that team. For example, if the challenge allows to execute commands in the target system, something like ```echo "ThisIsATeamName" > /tmp/SCORE_POINTS``` will take control of that machine and the platform will start giving points to the team named ```ThisIsATeamName```. [Here] (https://github.com/facebook/fbctf/blob/master/extra/score_base.py) there is an example of an scoring agent that works with the platform.
+In order to setup a Base level, you need an agent running in the target system to read the contents of the file ```/tmp/SCORE_POINTS```. If the file contains the name of one of the teams participating in the competition, the points will go to that team. For example, if the challenge allows to execute commands in the target system, something like ```echo "ThisIsATeamName" > /tmp/SCORE_POINTS``` will take control of that machine and the platform will start giving points to the team named ```ThisIsATeamName```. [Here] (https://github.com/rafaelfoster/fbctf/blob/master/extra/score_base.py) there is an example of an scoring agent that works with the platform.
 When creating a Base level, you need to create a Link to the actual system. Just add a Link from the admin page using the format ```IP_Address:Port``` and it will be ready to go.
 
 ## Hints
 
 The FBCTF platform also allows for hints, which may be provided by the organizer. In some cases, hints will be in the problem description. In other cases, you will see a hint button below the challenge. If there is no hint penalty, clicking on the hint button will display the hint. If there is a penalty, the penalty will be displayed on the button, and you can pay the penalty to access the hint, if you have enough points to do so.
 
-For samples of challenges and quizzes, please see the [demo_levels] (https://github.com/facebook/fbctf/tree/master/demo_levels) file in this repository. 
+For samples of challenges and quizzes, please see the [demo_levels] (https://github.com/rafaelfoster/fbctf/tree/master/demo_levels) file in this repository. 

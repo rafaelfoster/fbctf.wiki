@@ -4,7 +4,7 @@ This guide is intended to help you get the platform up and running with as littl
 
 Please note that this guide is to be used with Ubuntu 16.04 LTS as the host operating system.  Other Linux distributions or operating systems are not _supported_ by the quick setup process.
 
-This guide details the quick setup mode which provides a streamlined and consistent build of the platform but offers less flexibility when compared to a custom installation.  If you would prefer to perform a custom installation, please see the [Development Installation Guide](https://github.com/facebook/fbctf/wiki/Installation-Guide,-Development) or [Production Installation Guide](https://github.com/facebook/fbctf/wiki/Installation-Guide,-Production).
+This guide details the quick setup mode which provides a streamlined and consistent build of the platform but offers less flexibility when compared to a custom installation.  If you would prefer to perform a custom installation, please see the [Development Installation Guide](https://github.com/rafaelfoster/fbctf/wiki/Installation-Guide,-Development) or [Production Installation Guide](https://github.com/rafaelfoster/fbctf/wiki/Installation-Guide,-Production).
 
 The FBCTF platform was designed with flexibility in mind, allowing for different types of installations, depending on the needs of the end user. The FBCTF platform can be installed either in Development Mode, or Production Mode. Development is for testing and agility, and production is for better performance and typically used for live events. Production mode utilizes an HHVM web cache, which speeds up processing.
 
@@ -31,7 +31,7 @@ Option | Description
 ## Direct Installation
 <a name="direct-install"></a>
 From the system you wish to install the platform, execute the following:
-* ``git clone https://github.com/facebook/fbctf``
+* ``git clone https://github.com/rafaelfoster/fbctf``
 * ``cd fbctf``
 * ``source ./extra/lib.sh``
 * ``quick_setup install prod`` ****or**** ``quick_setup install dev``
@@ -41,25 +41,25 @@ From the system you wish to install the platform, execute the following:
 For this setup you will need four systems, one for each service (nginx, hhvm, memcached, and mysql).  It is ****strongly**** recommended that you install each services in the same mode (production or development).  You will also need the replace the relevant IP addresses in the commands specified below.
 
 From the system you intend to use as the MySQL host, execute the following:
-* ``git clone https://github.com/facebook/fbctf``
+* ``git clone https://github.com/rafaelfoster/fbctf``
 * ``cd fbctf``
 * ``source ./extra/lib.sh``
 * ``quick_setup install_multi_mysql prod`` ****or**** ``quick_setup install_multi_mysql dev``
 
 From the system you intend to use as the Memcached host, execute the following:
-* ``git clone https://github.com/facebook/fbctf``
+* ``git clone https://github.com/rafaelfoster/fbctf``
 * ``cd fbctf``
 * ``source ./extra/lib.sh``
 * ``quick_setup install_multi_cache prod`` ****or**** ``quick_setup install_multi_cache dev``
 
 From the system you intend to use as the HHVM host, execute the following:
-* ``git clone https://github.com/facebook/fbctf``
+* ``git clone https://github.com/rafaelfoster/fbctf``
 * ``cd fbctf``
 * ``source ./extra/lib.sh``
 * ``quick_setup install_multi_hhvm prod <IP of MySQL Server> <IP of Memcached Server>`` ****or**** ``quick_setup install_multi_hhvm dev <IP of MySQL Server> <IP of Memcached Server>``
 
 From the system you intend to use as the Nginx host, execute the following:
-* ``git clone https://github.com/facebook/fbctf``
+* ``git clone https://github.com/rafaelfoster/fbctf``
 * ``cd fbctf``
 * ``source ./extra/lib.sh``
 * ``quick_setup install_multi_nginx prod <IP of HHVM Server>`` ****or**** ``quick_setup install_multi_nginx dev <IP of HHVM Server>``
@@ -67,7 +67,7 @@ From the system you intend to use as the Nginx host, execute the following:
 ## Standard Docker Startup
 <a name="docker"></a>
 From the system you wish to launch the platform, execute the following:
-* ``git clone https://github.com/facebook/fbctf``
+* ``git clone https://github.com/rafaelfoster/fbctf``
 * ``cd fbctf``
 * ``source ./extra/lib.sh``
 * ``quick_setup start_docker prod`` ****or**** ``quick_setup start_docker dev``
@@ -75,7 +75,7 @@ From the system you wish to launch the platform, execute the following:
 ## Multi-Container Docker Startup
 <a name="multi-docker"></a>
 From the system you wish to launch the platform, execute the following:
-* ``git clone https://github.com/facebook/fbctf``
+* ``git clone https://github.com/rafaelfoster/fbctf``
 * ``cd fbctf``
 * ``source ./extra/lib.sh``
 * ``quick_setup start_docker_multi prod`` ****or**** ``quick_setup start_docker_multi dev``
@@ -83,7 +83,7 @@ From the system you wish to launch the platform, execute the following:
 ## Standard Vagrant Startup
 <a name="vagrant"></a>
 From the system you wish to launch the platform, execute the following:
-* ``git clone https://github.com/facebook/fbctf``
+* ``git clone https://github.com/rafaelfoster/fbctf``
 * ``cd fbctf``
 * ``source ./extra/lib.sh``
 * ``quick_setup start_vagrant prod`` ****or**** ``quick_setup start_vagrant dev``
@@ -91,7 +91,7 @@ From the system you wish to launch the platform, execute the following:
 ## Multi-Container Vagrant Startup
 <a name="multi-vagrant"></a>
 From the system you wish to launch the platform, execute the following:
-* ``git clone https://github.com/facebook/fbctf``
+* ``git clone https://github.com/rafaelfoster/fbctf``
 * ``cd fbctf``
 * ``source ./extra/lib.sh``
 * ``quick_setup start_vagrant_multi prod`` ****or**** ``quick_setup start_vagrant_multi dev``

@@ -20,7 +20,7 @@ Facebook CTF is provided with a Attribution-Non Commercial Creative Commons (CC 
 
 * Organize a competition. This can be with as few as two participants and up to several thousand. Players can participate in-person, online, or a combination of the two.
 * Follow the setup instructions in GitHub repo to spin up the platform infrastructure.
-* Enter challenges into Admin Panel. For a step-by-step guide, please see the [demo_levels](https://github.com/facebook/fbctf/tree/master/demo_levels) file in the repo.
+* Enter challenges into Admin Panel. For a step-by-step guide, please see the [demo_levels](https://github.com/rafaelfoster/fbctf/tree/master/demo_levels) file in the repo.
 * Register participants in teams
 * Hack away!
 
@@ -30,13 +30,13 @@ Anyone can contribute towards the FBCTF platform. Using GitHub, you can generate
 
 The FBCTF team is always open to comments, suggestions, and improvements on the platform!
 
-Please see the [CONTRIBUTING](https://github.com/facebook/fbctf/blob/master/CONTRIBUTING.md) guide for more details.
+Please see the [CONTRIBUTING](https://github.com/rafaelfoster/fbctf/blob/master/CONTRIBUTING.md) guide for more details.
 
 ## Where can I find challenges for the FBCTF platform?
 
 The difficulty of any the game depends entirely on the challenges chosen by the organizer. The user experiences was designed to be easy enough for anyone to use. Facebook has hosted CTFs across all age and skill levels from middle school to advanced security engineers.
 
-You can build your own challenges or use various public challenges found online. For tips and tricks in crafting your own challenges, check out PPP’s awesome documentation [here](https://github.com/pwning/docs/blob/master/suggestions-for-running-a-ctf.markdown). You will also find some example levels within the FBCTF project, [here](https://github.com/facebook/fbctf/tree/master/demo_levels).
+You can build your own challenges or use various public challenges found online. For tips and tricks in crafting your own challenges, check out PPP’s awesome documentation [here](https://github.com/pwning/docs/blob/master/suggestions-for-running-a-ctf.markdown). You will also find some example levels within the FBCTF project, [here](https://github.com/rafaelfoster/fbctf/tree/master/demo_levels).
 
 Additionally, the FBCTF team is working on creating a private repository of custom challenges, focused on collegiate and advanced-level competitions. You can request access to these challenges by contacting ctf@fb.com with your GitHub username and background on your event. We’ll add you to the private repo once it’s completed.
  
@@ -46,17 +46,17 @@ The most extensive repository of challenges, however, is available at [captf](ht
 
 ## How do I get started using FBCTF?
 
-Start with the [Quick Setup Guide](https://github.com/facebook/fbctf/wiki/Quick-Setup-Guide). You can also learn more about administration of FBCTF within the [Admin Guide](https://github.com/facebook/fbctf/wiki/Admin-Guide). 
+Start with the [Quick Setup Guide](https://github.com/rafaelfoster/fbctf/wiki/Quick-Setup-Guide). You can also learn more about administration of FBCTF within the [Admin Guide](https://github.com/rafaelfoster/fbctf/wiki/Admin-Guide). 
 
 ## How do I obtain assistance with FBCTF?
 
 Start by looking through the provided documentation:
 
-* [Readme](https://github.com/facebook/fbctf/blob/master/README.md)
-* [Frequently Asked Questions](https://github.com/facebook/fbctf/wiki/FAQ)
-* [Troubleshooting and Performance Guide](https://github.com/facebook/fbctf/wiki/Troubleshooting-and-Performance-Guide)
+* [Readme](https://github.com/rafaelfoster/fbctf/blob/master/README.md)
+* [Frequently Asked Questions](https://github.com/rafaelfoster/fbctf/wiki/FAQ)
+* [Troubleshooting and Performance Guide](https://github.com/rafaelfoster/fbctf/wiki/Troubleshooting-and-Performance-Guide)
 
-Remember that if you are having an issue, chances are high that somebody else has experienced it in the past. Search through the [GitHub FBCTF Issues section](https://github.com/facebook/fbctf/issues).
+Remember that if you are having an issue, chances are high that somebody else has experienced it in the past. Search through the [GitHub FBCTF Issues section](https://github.com/rafaelfoster/fbctf/issues).
 
 Examine your installation and operational logs. At times these logs will provide a clear answer to your issue. Look through the following logs, and note any anomalies:
 
@@ -64,7 +64,7 @@ Examine your installation and operational logs. At times these logs will provide
 * `/var/log/nginx/error.log`
 * Output of `provision.sh` script
 
-If you still cannot find any information to resolve your issue, please post under the [GitHub FBCTF Issues section](https://github.com/facebook/fbctf/issues). When posting your issue, ensure you include as much information as possible. This will assist developers with tracking down and resolving your issue. Include the following information in your post:
+If you still cannot find any information to resolve your issue, please post under the [GitHub FBCTF Issues section](https://github.com/rafaelfoster/fbctf/issues). When posting your issue, ensure you include as much information as possible. This will assist developers with tracking down and resolving your issue. Include the following information in your post:
 
 * Informative and Concise Subject for your Issue
 * Current version of FBCTF installed (commit head)
@@ -76,9 +76,9 @@ If you still cannot find any information to resolve your issue, please post unde
 
 ## I found a bug, what should I do?
 
-When discovering a bug in the platform, first search the [GitHub FBCTF Issues section](https://github.com/facebook/fbctf/issues). You may find that somebody else has already reported the issue, or that it’s a misconfiguration. Update the existing issue as appropriate.
+When discovering a bug in the platform, first search the [GitHub FBCTF Issues section](https://github.com/rafaelfoster/fbctf/issues). You may find that somebody else has already reported the issue, or that it’s a misconfiguration. Update the existing issue as appropriate.
 
-If nobody else has reported the issue, file a new issue on the [GitHub FBCTF Issues section](https://github.com/facebook/fbctf/issues). Ensure you provide all relevant details, as shown above. If you already have a workaround, provide that information in your issue request.
+If nobody else has reported the issue, file a new issue on the [GitHub FBCTF Issues section](https://github.com/rafaelfoster/fbctf/issues). Ensure you provide all relevant details, as shown above. If you already have a workaround, provide that information in your issue request.
 
 If you have found a solution or are providing a bug fix for the issue at hand, please file a Pull Request on GitHub with the corrections. The FBCTF team always appreciates external ideas and assistance!
 
@@ -90,7 +90,7 @@ FBCTF supports a wide range of languages, and can be changed by selecting the ap
 
 ## What kind of Rules should I use for an event?
 
-You can find a FBCTF created template of general rules for an event [here](https://github.com/facebook/fbctf/wiki/Rules). This should be modified depending on the structure and style of your event.
+You can find a FBCTF created template of general rules for an event [here](https://github.com/rafaelfoster/fbctf/wiki/Rules). This should be modified depending on the structure and style of your event.
 
 ## How difficult should the challenges be when designing a FBCTF event?
 
@@ -127,7 +127,7 @@ It is extremely important to note that there are many variables when considering
 
 The FBCTF platform can handle thousands of users when properly configured and load balanced in a multi-server setup. Like any large deployment, you should ensure the platform is well tuned and tested before the event.
 
-See the [Troubleshooting and Performance Guide](https://github.com/facebook/fbctf/wiki/Troubleshooting-and-Performance-Guide) for more details on tuning performance.
+See the [Troubleshooting and Performance Guide](https://github.com/rafaelfoster/fbctf/wiki/Troubleshooting-and-Performance-Guide) for more details on tuning performance.
 
 ## Can I host a large event using the FBCTF platform?
 
@@ -137,7 +137,7 @@ Utilizing a Large EC2 Instance, events of up to 70 teams have successfully been 
 
 Utilizing a Multi-Server FBCTF deployment with load balancing, events of up to 950 teams have successfully been run.
 
-See the [Troubleshooting and Performance Guide](https://github.com/facebook/fbctf/wiki/Troubleshooting-and-Performance-Guide) for more details on tuning performance.
+See the [Troubleshooting and Performance Guide](https://github.com/rafaelfoster/fbctf/wiki/Troubleshooting-and-Performance-Guide) for more details on tuning performance.
 
 ## What size cloud instance should I utilize for FBCTF?
 
@@ -145,7 +145,7 @@ This depends heavily on the number of participants utilizing the platform during
 
 For larger events over ~200 users, you should utilize a multi-server setup with FBCTF. Otherwise you will likely run into network stack limits, regardless of the instance size.
 
-See the [Troubleshooting and Performance Guide](https://github.com/facebook/fbctf/wiki/Troubleshooting-and-Performance-Guide) for more details on tuning performance.
+See the [Troubleshooting and Performance Guide](https://github.com/rafaelfoster/fbctf/wiki/Troubleshooting-and-Performance-Guide) for more details on tuning performance.
 
 ## When should I utilize a multi-server setup for FBCTF?
 
@@ -153,7 +153,7 @@ Large events of over ~200 users will likely required a multi-server setup for FB
 
 Note that multi-event setups can be even more effective when utilizing load balancing with HHVM servers. Extremely large events (over ~500 users) may also require load balancing of NGINX and Memcached servers. Keep in mind that the multi-server setup, and the load balancing of various servers, causes additional network overhead, and should only be utilized for large events.
 
-See the [Troubleshooting and Performance Guide](https://github.com/facebook/fbctf/wiki/Troubleshooting-and-Performance-Guide) for more details on tuning performance.
+See the [Troubleshooting and Performance Guide](https://github.com/rafaelfoster/fbctf/wiki/Troubleshooting-and-Performance-Guide) for more details on tuning performance.
 
 ## Should I use Development or Production mode when provisioning?
 
@@ -190,7 +190,7 @@ set_password <new_password> <db_user> <db_password> <db_name> <present working d
 
 ## How can I debug issues with FBCTF?
 
-See the [Troubleshooting and Performance Guide](https://github.com/facebook/fbctf/wiki/Troubleshooting-and-Performance-Guide) for details on troubleshooting issues in platform.
+See the [Troubleshooting and Performance Guide](https://github.com/rafaelfoster/fbctf/wiki/Troubleshooting-and-Performance-Guide) for details on troubleshooting issues in platform.
 
 ## How do I reset the database from the command line?
 
@@ -215,7 +215,7 @@ Run `./extra/provision.sh -h` for full help with all the parameters.
 
 Note that any new platform database changes must be manually updated at this time. This means the updated code may be incompatible with the current database schema. Thus, you should only update if you are comfortable dropping and recreating the database, or if you are comfortable fixing the database schema manually.
 
-If you do reset the database, you can import your previous game data.  See the [Admin Guide](https://github.com/facebook/fbctf/wiki/Admin-Guide) for more details.
+If you do reset the database, you can import your previous game data.  See the [Admin Guide](https://github.com/rafaelfoster/fbctf/wiki/Admin-Guide) for more details.
 
 ## When and how should I flush memcached?
 

@@ -31,7 +31,7 @@ Install the *git* package which will allow you to clone the FBCTF project to you
 
 Clone the FBCTF project by running the following command. This will create folder called *fbctf* in the current directory:
 
-`git clone https://github.com/facebook/fbctf`
+`git clone https://github.com/rafaelfoster/fbctf`
 
 Navigate to the *fbctf* directory:
 
@@ -74,7 +74,7 @@ After installing Docker, install git:
 
 Clone the FBCTF project as shown below:
 
-`git clone https://github.com/facebook/fbctf`
+`git clone https://github.com/rafaelfoster/fbctf`
 
 Navigate to the *fbctf* directory:
 
@@ -124,7 +124,7 @@ Install rsync, a tool utilized to copy files properly:
 
 Clone the platform files onto your local system:
 
-`git clone https://github.com/facebook/fbctf`
+`git clone https://github.com/rafaelfoster/fbctf`
 
 Browse to the code directory:
 

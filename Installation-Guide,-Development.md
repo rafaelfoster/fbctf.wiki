@@ -46,7 +46,7 @@ Next, install _Vagrant_ itself.
 After installing the Vagrant software, run the following commands to bring up the Vagrant VM and initiate installation of the FBCTF platform:
 
 ```
-git clone https://github.com/facebook/fbctf
+git clone https://github.com/rafaelfoster/fbctf
 cd fbctf
 ```
 
@@ -101,7 +101,7 @@ After installing Docker, install git:
 
 Clone the FBCTF project as shown below:
 
-`git clone https://github.com/facebook/fbctf`
+`git clone https://github.com/rafaelfoster/fbctf`
 
 Navigate to the *fbctf* directory:
 
@@ -135,7 +135,7 @@ Install the *git* package which will allow you to clone the FBCTF project to you
 
 Clone the FBCTF project by running the following command. This will create folder called *fbctf* in the current directory:
 
-`git clone https://github.com/facebook/fbctf`
+`git clone https://github.com/rafaelfoster/fbctf`
 
 Navigate to the *fbctf* directory:
 
